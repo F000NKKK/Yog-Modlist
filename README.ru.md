@@ -8,7 +8,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.2.0-informational.svg)](yog.toml)
-[![yog-kit 0.15](https://img.shields.io/badge/yog--kit-0.15-orange.svg)](https://crates.io/crates/yog-kit)
+[![yog-kit 0.20](https://img.shields.io/badge/yog--kit-0.20-orange.svg)](https://crates.io/crates/yog-kit)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1%20%7C%201.21.1%20%7C%2026.2-62B47A.svg)](https://github.com/F000NKKK/Yog-Mod-Loader)
 [![Loaders](https://img.shields.io/badge/loaders-Fabric%20%7C%20NeoForge%20%7C%20Forge-8A2BE2.svg)](https://github.com/F000NKKK/Yog-Mod-Loader)
 
@@ -70,6 +70,8 @@ Java-модов платформы.
 [`.yres`](https://github.com/F000NKKK/Yog-IDLE/blob/master/docs/yres.md).
 
 ## 🔨 Сборка
+
+[Подробная инструкция: сборка, ручная установка и восстановление macOS](docs/build.ru.md).
 
 Нужен CLI `yog` (`cargo install yog-cli`).
 
